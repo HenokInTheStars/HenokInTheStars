@@ -72,10 +72,6 @@ ask_me:      RAG, FastAPI, Next.js, turning messy data into decisions
   <img src="https://streak-stats.demolab.com?user=HenokInTheStars&hide_border=true&background=060a0b&stroke=1f3330&ring=2dd4bf&fire=2dd4bf&currStreakNum=ecf2f1&sideNums=ecf2f1&currStreakLabel=2dd4bf&sideLabels=c9d6d4&dates=93a19f" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/0f766e/HenokInTheStars" alt="Contribution calendar" />
-</p>
-
 <details>
 <summary><sub>↑ ↑ ↓ ↓ ← → ← →</sub></summary>
 
