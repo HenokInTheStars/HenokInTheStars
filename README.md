@@ -69,7 +69,11 @@ ask_me:      RAG, FastAPI, Next.js, turning messy data into decisions
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HenokInTheStars&bg_color=060a0b&color=93a19f&line=2dd4bf&point=ecf2f1&area=true&area_color=2dd4bf&hide_border=true&title_color=2dd4bf" alt="Contribution activity" />
+  <img src="https://streak-stats.demolab.com?user=HenokInTheStars&hide_border=true&background=060a0b&stroke=1f3330&ring=2dd4bf&fire=2dd4bf&currStreakNum=ecf2f1&sideNums=ecf2f1&currStreakLabel=2dd4bf&sideLabels=c9d6d4&dates=93a19f" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/0f766e/HenokInTheStars" alt="Contribution calendar" />
 </p>
 
 <details>
