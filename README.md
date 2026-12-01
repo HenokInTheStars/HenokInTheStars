@@ -7,6 +7,7 @@
   <img src="https://raw.githubusercontent.com/HenokInTheStars/portfolio/main/src/assets/logo.png" width="72" alt="Henok Solomon logo" />
 </picture>
 
+
 <br />
 
 <a href="https://www.henoksolomon.com">
